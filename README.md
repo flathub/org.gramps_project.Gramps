@@ -30,6 +30,17 @@ Dependencies added to the flatpak
 - TTF-Freefonts
 - python-fontconfig
 - pycountry
+- python3-keyring
+- cffi
+- cryptography
+- jaraco.classes-3.4.0
+- jaraco_context
+- jaraco_functools
+- jeepney
+- dbus-python
+- more_itertools
+- pycparser
+- secretstorage
 
 To request another prerequisite be added to support another Gramps add-on, you can request it at the gramps project flatpak github.
 
